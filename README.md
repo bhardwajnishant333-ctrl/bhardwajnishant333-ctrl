@@ -1,16 +1,17 @@
-## Hi there 👋
+### AI systems architecture · Frontier model evaluation · Cross-domain research
 
-<!--
-**bhardwajnishant333-ctrl/bhardwajnishant333-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design systems and direct frontier models to build them. Three years of daily, adversarial work across three model generations, and a decade before that reading markets: complex systems understood through how they behave.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Pivyon](https://pivyon.com)**\
+The first of eleven. A research lab and product universe for the people who build frontier AI and the people who rely on it.
+
+**[ChatGPT vs Claude](https://pivyon.com/chatgpt-vs-claude)**\
+A Pivyon product. Which model fits your work and your budget, re-checked every day.
+
+---
+
+Ten more independent projects, each its own tool for a different problem, built and ready to deploy. Each launches when it is proven.
+
+hello@pivyon.com
